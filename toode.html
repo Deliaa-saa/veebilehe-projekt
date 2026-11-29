@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toode — Doversoft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/tootekaart.css">
+  <link rel="stylesheet" href="CSS/toode.css">
+</head>
+<body class="tooted-leht">
+  <header>
+    <a href="index.html" class="logo"><img src="Images/logo.svg" alt="Doversofti logo">Doversoft</a>
+    <nav class="navigation">
+      <a href="index.html">Avaleht</a>
+      <a href="meist.html">Meist</a>
+      <a href="tooted.html">Tooted</a>
+      <a href="kontakt.html">Kontakt</a>
+      <button class="btnLogin-popup">Logi sisse</button>
+    </nav>
+  </header>
+
+  <main class="konteiner">
+    <p class="leivapuru" id="toote-puru"><a href="index.html">Avaleht</a> / <a href="tooted.html">Tooted</a></p>
+
+    <!-- Toote põhiinfo: JS täidab andmetega (toode valitakse lingist, nt toode.html?id=G526) -->
+    <div class="toote-leht" id="toote-leht">
+      <div class="toote-pilt-suur">
+        <img id="toote-pilt" src="img/logo.svg" alt="Tootepilt">
+      </div>
+      <div class="toote-info">
+        <span class="toode-brand" id="toote-brand"></span>
+        <h1 id="toote-nimi">Toode</h1>
+        <p class="toote-lyhi" id="toote-lyhi"></p>
+
+        <fieldset class="toote-variandid" id="toote-variandid" hidden>
+          <legend>Vali variant</legend>
+          <div id="variandi-nupud" class="variandi-nupud"></div>
+        </fieldset>
+
+        <p class="toote-hind"><span class="hind" id="toote-hind"></span> <small>sh KM 24%</small></p>
+
+        <form class="toote-osta" id="toote-vorm">
+          <label for="toote-kogus" class="peidetud">Kogus</label>
+          <input type="number" id="toote-kogus" value="1" min="1" max="999">
+          <button type="submit" class="nupp nupp-sinine" id="toote-nupp">Lisa korvi</button>
+        </form>
+        <p class="toote-kood">Tootekood: <b id="toote-kood"></b></p>
+      </div>
+    </div>
+
+    <!-- Kirjeldus ja tehnilised andmed -->
+    <section class="sektsioon toote-detailid" id="toote-detailid">
+      <div>
+        <h2>Kirjeldus</h2>
+        <div id="toote-kirjeldus" class="toote-kirjeldus"></div>
+      </div>
+      <div>
+        <h2>Tehnilised andmed</h2>
+        <dl id="toote-tunnused" class="tunnused"></dl>
+      </div>
+    </section>
+
+    <!-- Sama kategooria teised tooted -->
+    <section class="sektsioon" id="sarnased-osa">
+      <div class="sektsiooni-pais">
+        <h2>Samast kategooriast</h2>
+        <a href="tooted.html" id="sarnased-link">Vaata kõiki →</a>
+      </div>
+      <div class="tooted-grid" id="sarnased"></div>
+    </section>
+
+    <div class="tyhi" id="pole-toodet" hidden>
+      <p>Sellist toodet ei leitud.</p>
+      <a href="tooted.html" class="nupp nupp-sinine">Mine kataloogi</a>
+    </div>
+  </main>
+
+  <script src="JavaScript/tooteandmed.js"></script>
+  <script src="JavaScript/tootekaart.js"></script>
+  <script src="JavaScript/toode.js"></script>
+</body>
+</html>
