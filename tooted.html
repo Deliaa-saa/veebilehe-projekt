@@ -2,13 +2,16 @@
 <html lang="et">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title></title>
+  <title>Tooted — Doversoft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="CSS/style.css">
-  
+  <link rel="stylesheet" href="CSS/tootekaart.css">
+  <link rel="stylesheet" href="CSS/tooted.css">
 </head>
-<body class="login-page">
+<body class="tooted-leht">
   <header>
     <a href="index.html" class="logo"><img src="Images/logo.svg" alt="Doversofti logo">Doversoft</a>
     <nav class="navigation">
@@ -19,5 +22,69 @@
       <button class="btnLogin-popup">Logi sisse</button>
     </nav>
   </header>
+
+  <main class="konteiner">
+    <p class="leivapuru"><a href="index.html">Avaleht</a> / <span id="leivapuru-kat">Tooted</span></p>
+    <h1 id="kataloogi-pealkiri">Kõik tooted</h1>
+
+    <div class="kataloog">
+      <!-- Filtrid -->
+      <aside class="filtrid">
+        <form id="filtri-vorm">
+          <fieldset>
+            <legend>Kategooria</legend>
+            <div id="kat-valikud"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Kaubamärk</legend>
+            <label for="brand" class="peidetud">Kaubamärk</label>
+            <select id="brand" class="filtri-valik">
+              <option value="">Kõik kaubamärgid</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Hind kuni <output id="hind-naidik" for="max-hind">100 €</output></legend>
+            <label for="max-hind" class="peidetud">Maksimaalne hind</label>
+            <input type="range" id="max-hind" min="1" max="100" value="100">
+          </fieldset>
+
+          <button type="reset" class="nupp nupp-hele" id="tyhjenda">Tühjenda filtrid</button>
+        </form>
+      </aside>
+
+      <!-- Tooted -->
+      <section class="tulemused" aria-label="Tooted">
+        <div class="tooriba">
+          <p id="tulemuste-arv">0 toodet</p>
+          <div class="tooriba-paremal">
+            <label for="kataloog-otsi" class="peidetud">Otsi kataloogist</label>
+            <input type="search" id="kataloog-otsi" placeholder="Otsi…">
+            <label for="sorteeri" class="peidetud">Sorteeri</label>
+            <select id="sorteeri">
+              <option value="populaarne">Populaarsed enne</option>
+              <option value="odav">Hind: odavamad enne</option>
+              <option value="kallis">Hind: kallimad enne</option>
+              <option value="nimi">Nimi A–Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="aktiivsed-filtrid" id="aktiivsed-filtrid"></div>
+        <div class="tooted-grid" id="kataloogi-tooted"></div>
+        <div class="rohkem">
+          <button type="button" class="nupp nupp-hele" id="naita-rohkem" hidden>Näita rohkem</button>
+        </div>
+        <div class="tyhi" id="tyhi" hidden>
+          <p>Selliste filtritega tooteid ei leitud.</p>
+          <button type="button" class="nupp nupp-sinine" id="tyhi-nupp">Näita kõiki tooteid</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="JavaScript/tooteandmed.js"></script>
+  <script src="JavaScript/tootekaart.js"></script>
+  <script src="JavaScript/tooted.js"></script>
 </body>
 </html>

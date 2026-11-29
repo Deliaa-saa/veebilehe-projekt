@@ -1,0 +1,398 @@
+/* ==========================================================
+   tootekaart.css — toodete lehtede (tooted.html, toode.html) ühised stiilid:
+   värvid, nupud, tootekaart, teade, leivapuru.
+   Päis tuleb tiimi failist style.css.
+   Branch: feature/tooted
+   ========================================================== */
+
+/* ---------- Värvid ja muutujad ---------- */
+:root {
+  --sinine: #2447f5;
+  --sinine-tume: #1b38d6;
+  --sinine-hele: #eef1ff;
+  --kollane: #ffb020;
+  --kollane-tume: #f29a00;
+  --tume: #0f172a;
+  --tekst: #334155;
+  --hall: #64748b;
+  --joon: #e6e9f0;
+  --taust: #f5f6fa;
+  --valge: #ffffff;
+  --roheline: #16a34a;
+  --punane: #e5484d;
+  --raadius: 0;
+  --raadius-vaike: 0;
+  --vari: 0 10px 30px -12px rgba(15, 23, 42, 0.18);
+  --vari-vaike: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --laius: 1240px;
+}
+
+/* ---------- Põhi ---------- */
+/* style.css paneb kogu lehe sisu keskele (body display: flex).
+   Toodete lehtedel tahame tavalist lehte, mis algab päise alt. */
+body.tooted-leht {
+  display: block;
+  padding-top: 0;
+  background: var(--taust);
+  color: var(--tekst);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Päis on style.css-is "fixed" ja telefonis mitmerealine (eri kõrgusega).
+   "sticky" päis jääb samuti üles kinni, aga võtab ise täpselt nii palju ruumi,
+   kui vaja, nii et lehe algus ei jää kunagi päise alla. */
+.tooted-leht header {
+  position: sticky;
+  top: 0;
+}
+
+/* style.css paneb igale elemendile fondi "Poppins" ja nullib vahed (* { ... }).
+   Toodete osas kasutame fonti Inter ja tavalisi vahesid. */
+.tooted-leht main,
+.tooted-leht main * {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+/* :where() teeb need reeglid nõrgaks, et klassidega reeglid (nt .leivapuru)
+   saaksid oma vahed ise määrata */
+:where(.tooted-leht main) p {
+  margin: 0 0 1em;
+}
+
+:where(.tooted-leht) :is(h1, h2, h3) {
+  color: var(--tume);
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+
+:where(.tooted-leht main) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:where(.tooted-leht main) img {
+  max-width: 100%;
+  display: block;
+}
+
+.konteiner {
+  max-width: var(--laius);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Peidab elemendi silmale, aga ekraanilugeja loeb selle ette (vormide sildid) */
+.peidetud {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Nupud ---------- */
+.nupp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 0;
+  padding: 12px 20px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.nupp:active {
+  transform: scale(0.97);
+}
+
+.nupp-sinine {
+  background: var(--sinine);
+  color: var(--valge);
+}
+
+.nupp-sinine:hover {
+  background: var(--sinine-tume);
+}
+
+.nupp-kollane {
+  background: var(--kollane);
+  color: var(--tume);
+}
+
+.nupp-kollane:hover {
+  background: var(--kollane-tume);
+}
+
+.nupp-tume {
+  background: var(--tume);
+  color: var(--valge);
+}
+
+.nupp-hele {
+  background: var(--sinine-hele);
+  color: var(--sinine);
+}
+
+/* ---------- Pealkiri + "vaata kõiki" ---------- */
+.sektsioon {
+  margin: 48px 0;
+}
+
+.sektsiooni-pais {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 20px;
+}
+
+.sektsiooni-pais h2 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.sektsiooni-pais a {
+  color: var(--sinine);
+  font-weight: 600;
+}
+
+/* ---------- Tootekaart ---------- */
+.tooted-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.toode {
+  background: var(--valge);
+  border: 1px solid var(--joon);
+  border-radius: 0;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.toode:hover {
+  box-shadow: var(--vari);
+  transform: translateY(-3px);
+}
+
+.toode-pilt {
+  position: relative;
+  background: var(--valge);
+  border: 1px solid var(--joon);
+  border-radius: 0;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+}
+
+/* Päris tootepildid on erineva suurusega. Pildikast on alati ruut ja pilt
+   asetatakse kasti sisse (position: absolute), nii et pikk pilt ei venita kasti
+   ja kõik kaardid on ühesuurused. object-fit: contain = pilt mahub tervikuna. */
+.toode-pilt {
+  overflow: hidden;
+}
+
+.toode-pilt img {
+  position: absolute;
+  inset: 8%;
+  width: 84%;
+  height: 84%;
+  object-fit: contain;
+}
+
+.silt {
+  position: absolute;
+  z-index: 1; /* silt on alati pildi peal, mitte all */
+  top: 10px;
+  left: 10px;
+  padding: 3px 8px;
+  border-radius: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--valge);
+  background: var(--sinine);
+}
+
+.silt-soodus {
+  background: var(--punane);
+}
+
+.silt-valikud {
+  left: auto;
+  right: 10px;
+  background: var(--tume);
+}
+
+.toode-brand {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--sinine);
+  text-transform: uppercase;
+}
+
+.toode h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 4px 0 6px;
+  flex: 1;
+}
+
+.toode h3 a:hover {
+  color: var(--sinine);
+}
+
+.toode-kood {
+  font-size: 13px;
+  color: var(--hall);
+  margin: 0 0 10px;
+}
+
+/* Variandi (värv, suurus) valik tootekaardil */
+.variandi-valik {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--joon);
+  border-radius: 0;
+  background: var(--valge);
+  font: inherit;
+  font-size: 14px;
+}
+
+.nupp:disabled {
+  background: var(--joon);
+  color: var(--hall);
+  cursor: not-allowed;
+}
+
+.toode-all {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.hind {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--tume);
+}
+
+.vana-hind {
+  font-size: 13px;
+  color: var(--hall);
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+.toode .nupp {
+  padding: 9px 12px;
+  font-size: 14px;
+}
+
+/* ---------- Teade "Lisatud korvi" ---------- */
+.teade {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 120px);
+  background: var(--tume);
+  color: var(--valge);
+  padding: 12px 20px;
+  border-radius: 0;
+  box-shadow: var(--vari);
+  transition: transform 0.3s;
+  z-index: 50;
+}
+
+.teade.nahtav {
+  transform: translate(-50%, 0);
+}
+
+/* ---------- Leivapuru, märkeruudud ---------- */
+.leivapuru {
+  margin: 24px 0 8px;
+  font-size: 14px;
+  color: var(--hall);
+}
+
+.leivapuru a:hover {
+  color: var(--sinine);
+}
+
+main > h1 {
+  font-size: 32px;
+}
+
+/* Märkeruut koos tekstiga */
+.valik {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.valik input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--sinine);
+}
+
+/* ---------- Mobiil ---------- */
+@media (max-width: 760px) {
+  /* Tiimi päis ei mahu telefonis ühele reale: logo üles, menüü selle alla */
+  .tooted-leht header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .tooted-leht .navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 18px;
+  }
+
+  .tooted-leht .navigation a,
+  .tooted-leht .navigation .btnLogin-popup {
+    margin-left: 0;
+  }
+
+  .tooted-leht .navigation .btnLogin-popup {
+    width: auto;
+    height: 38px;
+    padding: 0 14px;
+    font-size: 1em;
+  }
+
+  .tooted-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+/* Grid'i veerud tohivad kitseneda: pikad tootenimed ja rippmenüüd
+   ei tohi lehte telefonis laiemaks lükata */
+.tooted-grid > *,
+.toode select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Väga pikad sõnad tootenimedes (nt "15-210-15x12") murtakse reale */
+.toode h3 {
+  overflow-wrap: anywhere;
+}
