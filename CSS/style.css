@@ -89,7 +89,11 @@ header {
 
 /*Sisselogimise lehe kujundus */
 .wrapper {
-    position: relative;
+       position: fixed;
+    top: 50%;
+    left: 50%;
+    margin: -220px 0 0 -200px;
+    z-index: 100;
     width: 400px;
     height: 440px;
     background: transparent;
