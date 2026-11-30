@@ -688,12 +688,12 @@ header {
 
 /* Slaidiesitluse ja populaarsete toodete vahe */
 .slideshow {
-    margin-bottom: 10px;
+    margin: 0 auto;
 }
 
 .home-products {
-    margin-top: 0;
-    padding-top: 10px;
+    margin: 0 auto 60px;
+    padding-top: 0;
 }
 
 .popular-section {
