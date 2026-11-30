@@ -93,7 +93,7 @@ header {
     top: 50%;
     left: 50%;
     margin: -220px 0 0 -200px;
-    z-index: 100;    
+    z-index: 100;
     width: 400px;
     height: 440px;
     background: transparent;
@@ -281,7 +281,7 @@ header {
     width: 90%;
     max-width: 1200px;
     height: 350px;
-    margin: 0 auto 50px auto;
+    margin: 100px auto 0 auto;
     position: relative;
     overflow: hidden;
     border-radius: 15px;
@@ -684,6 +684,20 @@ header {
 .weekly-button {
     padding: 13px 30px;
     font-size: 16px;
+}
+
+/* Slaidiesitluse ja populaarsete toodete vahe */
+.slideshow {
+    margin: 100px auto 0 auto;
+}
+
+.home-products {
+    margin: 0 auto 60px;
+    padding-top: 0;
+}
+
+.popular-section {
+    margin-top: 0;
 }
 
 
