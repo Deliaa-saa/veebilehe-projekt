@@ -709,3 +709,14 @@ header {
     max-height: 85%;
     object-fit: contain;
 }
+
+/* Nädala toote pilt */
+.weekly-placeholder {
+    background: #fff;
+}
+
+.weekly-placeholder img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
