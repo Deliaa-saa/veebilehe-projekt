@@ -688,7 +688,7 @@ header {
 
 /* Slaidiesitluse ja populaarsete toodete vahe */
 .slideshow {
-    margin: 0 auto;
+    margin: 100px auto 0 auto;
 }
 
 .home-products {
