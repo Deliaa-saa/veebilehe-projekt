@@ -1,0 +1,330 @@
+/* AVALEHT */
+
+.home-products {
+    width: 90%;
+    max-width: 1450px;
+    margin: 160px auto 60px;
+    color: #162938;
+}
+
+/* Pealkiri */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #162938;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+.view-all {
+    color: #162938;
+    font-weight: 600;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.view-all:hover {
+    color: #526d80;
+}
+
+/* Tooted */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.product-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 480px;
+    background: white;
+    border: 1px solid #e5e8eb;
+    border-radius: 12px;
+    padding: 18px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(22, 41, 56, 0.12);
+}
+
+/* Populaarne märgis */
+
+.popular-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #162938;
+    color: white;
+    padding: 7px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+/* Tühi tootepildi kast */
+
+.product-placeholder {
+    height: 230px;
+    background: #f1f3f5;
+    border: 1px solid #e1e5e8;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ba5ad;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Toote info */
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-info h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #162938;
+    margin-bottom: 10px;
+}
+
+.product-code {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Hind ja nupp */
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.product-price {
+    font-size: 21px;
+    font-weight: 700;
+    color: #162938;
+}
+
+.add-cart {
+    background: #162938;
+    color: white;
+    border: 2px solid #162938;
+    padding: 11px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.add-cart:hover {
+    background: white;
+    color: #162938;
+}
+
+/* Nädala toode */
+
+.weekly-product {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    min-height: 350px;
+    padding: 30px;
+    margin-top: 50px;
+    background: white;
+    border: 1px solid #e5e8eb;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(22, 41, 56, 0.07);
+}
+
+.weekly-placeholder {
+    flex: 0 0 260px;
+    height: 230px;
+    background: #f1f3f5;
+    border: 1px solid #e1e5e8;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ba5ad;
+    font-size: 18px;
+}
+
+.weekly-info {
+    flex: 1;
+}
+
+.weekly-label {
+    display: block;
+    color: #162938;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.weekly-info h2 {
+    font-size: 24px;
+    color: #162938;
+    margin-bottom: 15px;
+}
+
+.weekly-price {
+    font-size: 26px;
+    font-weight: 700;
+    color: #162938;
+}
+
+.countdown-title {
+    color: #777;
+    margin: 20px 0 10px;
+}
+
+.countdown {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.countdown div {
+    background: #162938;
+    color: white;
+    padding: 10px 16px;
+    display: flex;
+    gap: 4px;
+    align-items: baseline;
+    border-radius: 3px;
+}
+
+.countdown strong {
+    font-size: 23px;
+}
+
+.countdown span {
+    font-size: 13px;
+}
+
+.weekly-button {
+    padding: 13px 30px;
+    font-size: 16px;
+}
+
+/* Slaidiesitluse ja populaarsete toodete vahe */
+.slideshow {
+    margin: 100px auto 0 auto;
+}
+
+.home-products {
+    margin: 0 auto 60px;
+    padding-top: 0;
+}
+
+.popular-section {
+    margin-top: 0;
+}
+/* Populaarsete toodete pildid */
+.product-placeholder {
+    background: #fff;
+}
+
+.product-placeholder img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+/* Nädala toote pilt */
+.weekly-placeholder {
+    background: #fff;
+}
+
+.weekly-placeholder img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+/*slideshow*/
+
+.slideshow {
+    width: 90%;
+    max-width: 1200px;
+    height: 350px;
+    margin: 100px auto 0 auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 35px rgba(0, 0, 0, 0.20);
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.slide.active {
+    display: flex;
+}
+
+.slide img {
+    width: 45%;
+    height: 280px;
+    object-fit: contain;
+}
+
+.slide-info {
+    width: 40%;
+}
+
+.slide-info h2 {
+    font-size: 30px;
+}
+
+@media (max-width: 600px) {
+    .slideshow {
+        height: 450px;
+    }
+
+    .slide {
+        flex-direction: column;
+    }
+
+    .slide img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .slide-info {
+        width: 100%;
+    }
+}
