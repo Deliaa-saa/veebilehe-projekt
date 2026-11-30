@@ -396,3 +396,9 @@ main > h1 {
 .toode h3 {
   overflow-wrap: anywhere;
 }
+
+
+/* Peidetud elemendid jäävad alati peidetuks (ka siis, kui neil on display määratud) */
+[hidden] {
+    display: none !important;
+}

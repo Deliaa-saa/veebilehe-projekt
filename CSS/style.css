@@ -720,3 +720,37 @@ header {
     max-height: 85%;
     object-fit: contain;
 }
+
+/* Otsingurida päises (otsing viib toodete lehele: tooted.html?otsi=...) */
+.otsing {
+    flex: 1;
+    max-width: 420px;
+    display: flex;
+    margin: 0 30px;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.otsing input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    padding: 10px 14px;
+    font-size: 1em;
+    outline: none;
+}
+
+.otsing button {
+    border: 0;
+    padding: 0 18px;
+    background: #e8edf2;
+    color: #162938;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.otsing button:hover {
+    background: #d5dde5;
+}
