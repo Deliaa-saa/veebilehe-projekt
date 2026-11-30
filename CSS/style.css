@@ -699,7 +699,13 @@ header {
 .popular-section {
     margin-top: 0;
 }
+/* Populaarsete toodete pildid */
+.product-placeholder {
+    background: #fff;
+}
 
-
-
-
+.product-placeholder img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
