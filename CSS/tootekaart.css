@@ -32,7 +32,7 @@
    Toodete lehtedel tahame tavalist lehte, mis algab päise alt. */
 body.tooted-leht {
   display: block;
-  padding-top: 0;
+  padding-top: 34px;
   background: var(--taust);
   color: var(--tekst);
   font-size: 15px;
@@ -44,7 +44,7 @@ body.tooted-leht {
    kui vaja, nii et lehe algus ei jää kunagi päise alla. */
 .tooted-leht header {
   position: sticky;
-  top: 0;
+  top: 34px;
 }
 
 /* style.css paneb igale elemendile fondi "Poppins" ja nullib vahed (* { ... }).
