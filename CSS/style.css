@@ -10,12 +10,12 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: 134px;
+    padding-top: 135.5px;
     gap: 30px;
 }
 header {
     position: fixed;
-    top: 34px;
+    top: 35.5px;
     left: 0;
     width: 100%;
     padding: 20px 100px;
@@ -755,28 +755,34 @@ header {
     background: #d5dde5;
 }
 
-/* Pisike inforiba päise kohal */
+/* Pisike inforiba päise kohal (sama mis doversoft-katsetuse lehel) */
 .ylariba {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    height: 34px;
-    padding: 0 100px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #0b1620;
+    background: #0f172a;
     color: #cbd5e1;
     font-size: 13px;
+    line-height: 1.5;
     z-index: 100;
 }
 
-@media (max-width: 760px) {
-    .ylariba {
-        padding: 0 16px;
-    }
+.ylariba,
+.ylariba * {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
 
+.ylariba-sisu {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+@media (max-width: 760px) {
     .ylariba .peida-mobiilis {
         display: none;
     }
