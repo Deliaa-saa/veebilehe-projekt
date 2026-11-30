@@ -686,6 +686,20 @@ header {
     font-size: 16px;
 }
 
+/* Slaidiesitluse ja populaarsete toodete vahe */
+.slideshow {
+    margin-bottom: 20px;
+}
+
+.home-products {
+    margin-top: 0;
+    padding-top: 20px;
+}
+
+.popular-section {
+    margin-top: 0;
+}
+
 
 
 
