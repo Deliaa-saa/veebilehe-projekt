@@ -123,18 +123,19 @@
                     </div>
                 </div>
             </div>
+        </section>  
 
-          <section class="slideshow">
+        <section class="slideshow">
 
-    <div class="slide active">
-        <img src="Images/toode1.jpg" alt="Toode 1">
-        <div class="slide-info">
-            <h2>Käärid Plus Sc-175At Titanium</h2>
-            <p>Sinist värvi Plus Sc-175At Titaanium 18,8cm kummist käepidemega käärid.</p>
-            <h3>7.80 €</h3>
-            <button class="add-cart">Lisa korvi</button>
-        </div>
-    </div>
+          <div class="slide active">
+              <img src="Images/toode1.jpg" alt="Toode 1">
+              <div class="slide-info">
+                  <h2>Käärid Plus Sc-175At Titanium</h2>
+                  <p>Sinist värvi Plus Sc-175At Titaanium 18,8cm kummist käepidemega käärid.</p>
+                  <h3>7.80 €</h3>
+                  <button class="add-cart">Lisa korvi</button>
+              </div>
+          </div>
 
     <div class="slide">
         <img src="Images/toode2.jpg" alt="Toode 2">
@@ -155,10 +156,14 @@
             <button class="add-cart">Lisa korvi</button>
         </div>
     </div>
-</section>
 
-        </div>
+    <button class="prev" oneclick="changeSlide(-1)"><</button>
+    <button class="next" oneclick="changeSlide(1)"><</button>
+
+        
+    </section>
 
 </main>
+<script src="JavaScript/script.js"></script>
 </body>
 </html>
