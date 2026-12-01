@@ -650,3 +650,9 @@ header,
 .navigation .korvi-nupp:hover ion-icon {
     color: #8a9bc4;
 }
+
+
+/* Lühikesel lehel (nt Meist) lükkame jaluse ekraani alla serva, et selle alla ei jääks valget riba */
+.jalus {
+    margin-top: auto;
+}
