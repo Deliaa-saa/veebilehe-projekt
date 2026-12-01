@@ -617,3 +617,36 @@ header,
     border-color: #eef1ff;
     color: #162938;
 }
+
+
+/* ---------- Korvi ikoon päises ("Logi sisse" kõrval) ---------- */
+/* Valge ostukorvi ikoon, kõrval kollane arv */
+.navigation .korvi-nupp {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 28px;
+    vertical-align: middle;
+}
+
+/* Korvi ikoonil pole lingi allajoone efekti */
+.navigation .korvi-nupp::after {
+    display: none;
+}
+
+.korvi-nupp ion-icon {
+    font-size: 30px;
+    color: #fff;
+}
+
+/* Mitu toodet korvis on: valge number */
+.korvi-arv {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Hiirega peale minnes läheb ikoon heledaks hallikassiniseks */
+.navigation .korvi-nupp:hover ion-icon {
+    color: #8a9bc4;
+}
