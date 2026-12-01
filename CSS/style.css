@@ -591,3 +591,29 @@ header,
     background: #d5dcf5;
     color: #0f172a;
 }
+
+
+/* ---------- Jaluse alumine rida: tekst vasakul, päris lehe nupp paremal ---------- */
+.jalus-alumine {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Nupp, mis avab päris doversoft.ee lehe uues vahelehes */
+.jalus .vana-leht {
+    padding: 8px 14px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.jalus .vana-leht:hover {
+    background: #eef1ff;
+    border-color: #eef1ff;
+    color: #162938;
+}
