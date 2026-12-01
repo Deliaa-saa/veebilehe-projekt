@@ -205,3 +205,30 @@
   font-size: 13px;
   color: var(--hall);
 }
+
+
+/* ---------- Filtri read ühtlaseks ---------- */
+/* Kõik kategooriad sama suure tekstiga; alamkategooriaid eristab ainult taane */
+.valik,
+.valik.alam,
+.valik.alam2 {
+  font-size: 14px;
+  color: var(--tekst);
+}
+
+/* Peakategooria jääb paksuks ja tumedaks */
+.valik.pea {
+  color: var(--tume);
+}
+
+/* Ruuduke ja arv ei lähe pika nime kõrval väiksemaks */
+.valik input,
+.valik small {
+  flex-shrink: 0;
+}
+
+/* Kõik alamkategooriad ühe taandega (mitte kahe eri kaugusega) */
+.valik.alam,
+.valik.alam2 {
+  padding-left: 26px;
+}
