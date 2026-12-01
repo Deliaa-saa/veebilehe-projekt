@@ -445,3 +445,9 @@ header {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+
+/* ---------- Logo: "dover" valge, "soft" sinine ---------- */
+.logo b {
+    color: #2447f5;
+}
