@@ -154,10 +154,3 @@ document.addEventListener("click", (sundmus) => {
 });
 
 // Kui leht on laetud, näitame korvi arvu
-
-
-/* "Lisa korvi" nupp: hiirega peale minnes hallikassinine (nagu avalehe kiirtellimuse kast) */
-.nupp-sinine:hover:not(:disabled) {
-    background: #eef1ff;
-    color: #162938;
-}
