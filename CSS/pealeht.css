@@ -512,3 +512,145 @@ body {
     max-width: none;
     margin: 50px auto 0 auto;
 }
+
+
+/* ==========================================================
+   AVALEHE KUJUNDUS — variant C ("tume ja kontrastne"):
+   päise tumesinine (#162938) ja kollased rõhud,
+   kiirtellimus ja uudiskiri helesinised nagu variandis B
+   ========================================================== */
+.home-products,
+.home-products * {
+    font-family: "Inter", system-ui, Arial, sans-serif;
+}
+
+/* Kiirtellimus: helesinine taust nagu variandis B, tume tekst */
+.kiirtellimus {
+    background: #eef1ff;
+    color: #0f172a;
+}
+
+.kiirtellimus p {
+    color: #475569;
+}
+
+.kiirtellimus input {
+    border: 1px solid #d5dcf5;
+}
+
+/* "Lisa" nupp tumesinine nagu päis ja slaidiesitlus */
+.kiirtellimus button {
+    background: #162938;
+    color: #fff;
+}
+
+.kiirtellimus button:hover {
+    background: #0b1620;
+}
+
+/* Tootekaardid: kollane "Populaarne" silt */
+.product-card {
+    min-height: 430px;
+    border-radius: 8px;
+}
+
+.product-placeholder {
+    height: 200px;
+    border: 0;
+}
+
+.popular-label {
+    background: #ffb020;
+    color: #162938;
+}
+
+.add-cart {
+    background: #162938;
+    border-radius: 6px;
+}
+
+/* Slaidiesitlus: tumesinine taust, kollane hind ja nupp */
+.slideshow {
+    height: 380px;
+    border-radius: 8px;
+    box-shadow: none;
+    background: linear-gradient(120deg, #0b1620, #162938 60%, #24425a);
+}
+
+.slide {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding: 40px 60px;
+}
+
+.slide img {
+    width: 300px;
+    height: 300px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.slide-info {
+    width: 50%;
+    color: #fff;
+}
+
+.slide-info h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.slide-info p {
+    color: #b8c7d4;
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.slide-info h3 {
+    font-size: 30px;
+    color: #ffb020;
+    margin-bottom: 18px;
+}
+
+.slide .add-cart {
+    background: #ffb020;
+    border-color: #ffb020;
+    color: #162938;
+    padding: 12px 26px;
+    font-size: 16px;
+}
+
+/* Nädala toode: kollane äär ja kollane taimer */
+.weekly-product {
+    border: 2px solid #ffb020;
+    border-radius: 8px;
+}
+
+.countdown div {s
+    background: #ffb020;
+    color: #162938;
+}
+
+/* Uudiskiri: sama helesinine nagu kiirtellimus, tume tekst */
+.uudiskiri {
+    background: #eef1ff;
+    color: #0f172a;
+}
+
+.uudiskiri p {
+    color: #475569;
+}
+
+.uudiskiri input {
+    border: 1px solid #d5dcf5;
+}
+
+/* "Lisa korvi" nupud: hiirega peale minnes hallikassinine (nagu kiirtellimuse kast) */
+.add-cart:hover,
+.slide .add-cart:hover {
+    background: #eef1ff;
+    border-color: #eef1ff;
+    color: #162938;
+}
