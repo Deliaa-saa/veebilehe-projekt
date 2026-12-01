@@ -104,3 +104,29 @@ document.addEventListener('keydown', (sundmus) => {
     seaRippAvatud(false);
   }
 });
+
+/* ---------- 4) Korvi arv päises ---------- */
+// Loeme brauseri mälust (localStorage), mis korvis on, ja kirjutame
+// päise korvi nupule, mitu toodet seal kokku on.
+// Allikas: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+
+function naitaKorviArvu() {
+  let korv = {};
+  try {
+    korv = JSON.parse(localStorage.getItem('doversoft-korv')) || {};
+  } catch (viga) {
+    // Kui mälu ei saa lugeda (nt privaatne aken), on korv tühi
+  }
+
+  // Liidame kõigi toodete kogused kokku
+  let kokku = 0;
+  for (const kood in korv) {
+    kokku += korv[kood];
+  }
+
+  document.querySelectorAll('.korvi-arv').forEach((koht) => {
+    koht.textContent = kokku;
+  });
+}
+
+naitaKorviArvu();
