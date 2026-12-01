@@ -402,3 +402,10 @@ main > h1 {
 [hidden] {
     display: none !important;
 }
+
+
+/* "Lisa korvi" nupp: hiirega peale minnes hallikassinine (nagu avalehe kiirtellimuse kast) */
+.nupp-sinine:hover:not(:disabled) {
+    background: #eef1ff;
+    color: #162938;
+}
