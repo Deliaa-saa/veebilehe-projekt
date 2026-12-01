@@ -351,3 +351,97 @@ header {
         display: none;
     }
 }
+
+
+/* ---------- Jalus (kõigil lehtedel) ---------- */
+.jalus {
+    width: 100%;
+    background: #0f172a;
+    color: #94a3b8;
+    padding: 48px 0 24px;
+    font-family: "Inter", system-ui, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.jalus-sisu {
+    width: 90%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.jalus-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 32px;
+}
+
+.jalus h4 {
+    color: #fff;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.jalus ul {
+    list-style: none;
+}
+
+.jalus li {
+    margin-bottom: 6px;
+}
+
+.jalus a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.jalus a:hover {
+    color: #fff;
+}
+
+.jalus .jalus-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.jalus-logo img {
+    width: 34px;
+    height: 34px;
+}
+
+.jalus-logo b {
+    color: #2447f5;
+}
+
+.jalus-alumine {
+    border-top: 1px solid #1e293b;
+    margin-top: 32px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+/* Toodete lehtedel pole body vahet (gap), seega jätame jaluse kohale ise ruumi */
+.tooted-leht .jalus {
+    margin-top: 64px;
+}
+
+/* Ekraanilugeja jaoks peidetud tekst (nt vormi silt) */
+.peidetud {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+    .jalus-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
