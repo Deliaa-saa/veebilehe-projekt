@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ostukorv — Doversoft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/tootekaart.css">
+  <link rel="stylesheet" href="CSS/ostukorv.css">
+</head>
+<body class="tooted-leht">
+      <div class="ylariba">
+    <div class="ylariba-sisu">
+      <span>Tasuta tarne alates 50 €</span>
+      <span class="peida-mobiilis">Ettevõtetele arvega</span>
+      <span>+372 5805 6960</span>
+    </div>
+  </div>
+  <header>
+    <a href="index.html" class="logo"><img src="Images/logo.svg" alt="Doversofti logo"><span>dover<b>soft</b></span></a>
+        <form class="otsing" action="tooted.html" method="get">
+      <input type="search" name="otsi" placeholder="Otsi tooteid…" aria-label="Otsi tooteid">
+      <button type="submit">Otsi</button>
+    </form>
+    <nav class="navigation">
+      <a href="index.html">Avaleht</a>
+      <a href="meist.html">Meist</a>
+        <div class="rippmenyy">
+            <a href="tooted.html" id="rippmenyy-nupp" aria-expanded="false" aria-controls="rippmenyy-loend">Tooted ▾</a>
+            <div class="rippmenyy-loend" id="rippmenyy-loend">
+                <a class="ripp-koik" href="tooted.html">Kõik tooted →</a>
+                <div class="ripp-veerud">
+                    <div>
+                        <a class="ripp-pea" href="tooted.html?kat=72">Nõud, toidukaubad</a>
+                        <ul>
+                            <li><a href="tooted.html?kat=70">Nõud</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <a class="ripp-pea" href="tooted.html?kat=1">Paber</a>
+                        <ul>
+                            <li><a href="tooted.html?kat=31">Majapidamispaberid ja käterätikud</a></li>
+                            <li><a href="tooted.html?kat=4">Märkmepaberid</a></li>
+                            <li><a href="tooted.html?kat=9">Paberikaubad</a></li>
+                            <li><a href="tooted.html?kat=71">Salvrätikud</a></li>
+                            <li><a href="tooted.html?kat=30">Tualettpaberid</a></li>
+                            <li><a href="tooted.html?kat=7">Ümbrikud</a></li>
+                            <li><a href="tooted.html?kat=5">Valge koopiapaber</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <a class="ripp-pea" href="tooted.html?kat=3">Kool</a>
+                        <ul>
+                            <li><a href="tooted.html?kat=21">Liimid</a></li>
+                            <li><a href="tooted.html?kat=22">Värvid</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <a class="ripp-pea" href="tooted.html?kat=2">Kontor</a>
+                        <ul>
+                            <li><a href="tooted.html?kat=48">Augurauad</a></li>
+                            <li><a href="tooted.html?kat=51">Dokumendisahtlid lauale</a></li>
+                            <li><a href="tooted.html?kat=32">Dokumentide haldus ja arhiveerimine</a></li>
+                            <li><a href="tooted.html?kat=29">Harilikud ja mehhanilised pliiatsid</a></li>
+                            <li><a href="tooted.html?kat=55">Käärid</a></li>
+                            <li><a href="tooted.html?kat=33">Kirjutusvahendid</a></li>
+                            <li><a href="tooted.html?kat=75">Klambrid</a></li>
+                            <li><a href="tooted.html?kat=49">Klammerdajad ja klambrid</a></li>
+                            <li><a href="tooted.html?kat=69">Kleeplindid</a></li>
+                            <li><a href="tooted.html?kat=53">Kontoriliimid ja kleepmassid</a></li>
+                            <li><a href="tooted.html?kat=54">Korrektuurvahendid</a></li>
+                            <li><a href="tooted.html?kat=19">Kustukummid</a></li>
+                            <li><a href="tooted.html?kat=50">Lauagarniturid</a></li>
+                            <li><a href="tooted.html?kat=26">Markerid</a></li>
+                            <li><a href="tooted.html?kat=74">Noad, luubid, rahakummid</a></li>
+                            <li><a href="tooted.html?kat=60">Pliiatsiteritajad</a></li>
+                            <li><a href="tooted.html?kat=24">Registraatorid ja rõngaskaaned</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="kontakt.html">Kontakt</a>
+      <button class="btnLogin-popup">Logi sisse</button>
+              <a href="ostukorv.html" class="korvi-nupp" aria-label="Ostukorv"><ion-icon name="cart-outline"></ion-icon><span class="korvi-arv">0</span></a>
+    </nav>
+  </header>
+  <nav class="menyy" aria-label="Kategooriad">
+    <ul>
+        <li><a href="tooted.html?kat=72">Nõud, toidukaubad</a></li>
+        <li><a href="tooted.html?kat=1">Paber</a></li>
+        <li><a href="tooted.html?kat=3">Kool</a></li>
+        <li><a href="tooted.html?kat=2">Kontor</a></li>
+        <li><a href="tooted.html?kat=26">Markerid</a></li>
+        <li><a href="tooted.html?kat=33">Kirjutusvahendid</a></li>
+        <li><a href="tooted.html?kat=32">Dokumentide haldus</a></li>
+    </ul>
+</nav>
+  <div class="wrapper">
+    <span class="icon-close">
+      <ion-icon name="close"></ion-icon>
+    </span>
+    <div class="form-box login">
+      <h2>Logi sisse</h2>
+      <form action="#">
+        <div class="input-box">
+          <span class="icon">
+            <ion-icon name="mail"></ion-icon>
+          </span>
+          <input type="email" required>
+          <label>Email</label>
+        </div>
+        <div class="input-box">
+          <span class="icon">
+            <ion-icon name="lock-closed"></ion-icon>
+          </span>
+          <input type="password" required>
+          <label>Parool</label>
+        </div>
+        <div class="remember-forgot">
+          <label><input type="checkbox">Jäta meelde</label>
+          <a href="#">Unustasid parooli?</a>
+        </div>
+        <button type="submit" class="btn">Logi sisse</button>
+        <div class="login-register">
+          <p>Pole kasutajat? <a href="#" class="register-link">Registreeru</a></p>
+        </div>
+      </form>
+    </div>
+
+    <div class="form-box register">
+      <h2>Registreeru</h2>
+      <form action="#">
+        <div class="input-box">
+          <span class="icon">
+            <ion-icon name="person"></ion-icon>
+          </span>
+          <input type="text" required>
+          <label>Kasutajatunnus</label>
+        </div>
+        <div class="input-box">
+          <span class="icon">
+            <ion-icon name="mail"></ion-icon>
+          </span>
+          <input type="email" required>
+          <label>Email</label>
+        </div>
+        <div class="input-box">
+          <span class="icon">
+            <ion-icon name="lock-closed"></ion-icon>
+          </span>
+          <input type="password" required>
+          <label>Parool</label>
+        </div>
+        <div class="remember-forgot">
+          <label><input type="checkbox">Nõustun tingimustega</label>
+        </div>
+        <button type="submit" class="btn">Registreeru</button>
+        <div class="login-register">
+          <p>Juba on kasutaja? <a href="#" class="login-link">Logi sisse</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+    <main class="konteiner">
+    <p class="leivapuru"><a href="index.html">Avaleht</a> / Ostukorv</p>
+    <h1>Ostukorv</h1>
+
+    <!-- Tellimuse sammud -->
+    <ol class="edenemine">
+      <li class="tehtud">Ostukorv</li>
+      <li id="samm-tarne">Tarne ja andmed</li>
+      <li id="samm-valmis">Kinnitus</li>
+    </ol>
+
+    <div class="korv-paigutus" id="korv-paigutus">
+      <div class="korv-vasak">
+        <!-- Korvi read: ostukorv.js täidab -->
+        <section class="kaart" aria-label="Tooted korvis">
+          <div id="korvi-read"></div>
+          <div class="tyhi-korv" id="tyhi-korv" hidden>
+            <span class="tyhi-ikoon">🛒</span>
+            <h2>Sinu korv on tühi</h2>
+            <p>Lisa tooteid toodete lehelt või kasuta avalehel kiirtellimust.</p>
+            <a href="tooted.html" class="nupp nupp-sinine">Vaata tooteid</a>
+          </div>
+        </section>
+
+        <!-- Tellimuse vorm -->
+        <section class="kaart" id="tarne">
+          <h2>Tarne ja kontaktandmed</h2>
+          <form id="tellimuse-vorm" novalidate>
+            <div class="valikud">
+              <label class="tarne-valik">
+                <input type="radio" name="tarne" value="0" checked>
+                <span><b>Järeletulek Tartus</b><small>Tasuta · 1 tööpäev</small></span>
+              </label>
+              <label class="tarne-valik">
+                <input type="radio" name="tarne" value="2.99">
+                <span><b>Pakiautomaat</b><small>2,99 € · 1–2 tööpäeva</small></span>
+              </label>
+              <label class="tarne-valik">
+                <input type="radio" name="tarne" value="5.99">
+                <span><b>Kuller</b><small>5,99 € · järgmine tööpäev</small></span>
+              </label>
+            </div>
+
+            <div class="valjad">
+              <div class="vali">
+                <label for="nimi">Nimi</label>
+                <input type="text" id="nimi" name="nimi" autocomplete="name" required>
+                <small class="vea-tekst"></small>
+              </div>
+              <div class="vali">
+                <label for="email">E-post</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <small class="vea-tekst"></small>
+              </div>
+              <div class="vali">
+                <label for="telefon">Telefon</label>
+                <input type="tel" id="telefon" name="telefon" autocomplete="tel" placeholder="+372 …" required>
+                <small class="vea-tekst"></small>
+              </div>
+              <div class="vali">
+                <label for="ettevote">Ettevõte (valikuline)</label>
+                <input type="text" id="ettevote" name="ettevote" autocomplete="organization">
+                <small class="vea-tekst"></small>
+              </div>
+            </div>
+
+            <label class="valik"><input type="checkbox" id="arvega"> Soovin maksta arvega (ettevõttele, 14 päeva)</label>
+          </form>
+        </section>
+      </div>
+
+      <!-- Kokkuvõte paremal -->
+      <aside class="kaart kokkuvote">
+        <h2>Kokkuvõte</h2>
+        <dl>
+          <dt>Tooted (<span id="kv-arv">0</span> tk)</dt><dd id="kv-tooted">0,00 €</dd>
+          <dt>sh KM 24%</dt><dd id="kv-km">0,00 €</dd>
+          <dt>Tarne</dt><dd id="kv-tarne">Tasuta</dd>
+          <dt class="kokku">Kokku</dt><dd class="kokku" id="kv-kokku">0,00 €</dd>
+        </dl>
+        <p class="tasuta-tarne" id="tasuta-tarne"></p>
+        <div class="tasuta-riba"><span id="tasuta-riba"></span></div>
+        <button type="submit" form="tellimuse-vorm" class="nupp telli-nupp" id="telli-nupp">Esita tellimus</button>
+        <p class="turvaline">Turvaline makse · Tagastus 14 päeva</p>
+      </aside>
+    </div>
+
+    <!-- Kinnitus: ostukorv.js näitab pärast tellimist -->
+    <section class="kaart kinnitus" id="kinnitus" hidden>
+      <span class="kinnitus-ikoon">✓</span>
+      <h2>Aitäh, tellimus on vastu võetud!</h2>
+      <p>Tellimuse number <b id="tellimuse-nr"></b>. Saatsime kinnituse aadressile <b id="kinnitus-email"></b>.</p>
+      <a href="index.html" class="nupp nupp-sinine">Tagasi avalehele</a>
+    </section>
+  </main>
+
+<footer class="jalus">
+  <div class="jalus-sisu">
+    <div class="jalus-grid">
+      <div>
+        <a href="index.html" class="jalus-logo"><img src="Images/logo.svg" alt="Doversofti logo"><span>dover<b>soft</b></span></a>
+        <p>Kontori- ja koolitarbed ettevõtetele ja kodudele üle Eesti.</p>
+      </div>
+      <div>
+        <h4>Pood</h4>
+        <ul>
+          <li><a href="tooted.html">Kõik tooted</a></li>
+          <li><a href="tooted.html?kat=2">Kontoritarbed</a></li>
+          <li><a href="tooted.html?kat=1">Paber</a></li>
+          <li><a href="tooted.html?kat=3">Koolitarbed</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <ul>
+          <li><a href="index.html">Avaleht</a></li>
+          <li><a href="meist.html">Meist</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li>+372 5805 6960</li>
+          <li>info@doversoft.ee</li>
+          <li>Tartu, Eesti</li>
+        </ul>
+      </div>
+    </div>
+    <div class="jalus-alumine">
+      <p>© 2026 Doversoft · Tartu Ülikooli rühmatöö (LTAT.03.002) · Õppeprojekt, mitte päris e-pood. Tooteinfo ja pildid: <a href="http://www.doversoft.ee">doversoft.ee</a></p>
+      <a href="https://www.doversoft.ee" class="vana-leht" target="_blank" rel="noopener">Vaata päris Doversofti lehte ↗</a>
+    </div>  </div>
+</footer>
+  <script src="JavaScript/tooteandmed.js"></script>
+  <script src="JavaScript/tootekaart.js"></script>
+  <script src="JavaScript/ostukorv.js"></script>
+  <script src="JavaScript/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
