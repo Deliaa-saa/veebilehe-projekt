@@ -425,3 +425,30 @@ main > h1 {
     content: "★ ";
     color: #ffb020;
 }
+
+
+/* ---------- Pehmemad nurgad toodete lehtedel (nagu avalehel) ---------- */
+.filtrid,
+.toode,
+.toote-leht,
+.toote-detailid,
+.tyhi {
+  border-radius: 8px;
+}
+
+.toode-pilt,
+.toote-pilt-suur,
+.nupp,
+.kiip,
+.silt-valikud,
+.filtri-valik,
+.variandi-valik,
+.variandi-nupp span,
+.tooted-leht main input,
+.tooted-leht main select {
+  border-radius: 6px;
+}
+
+.valik small {
+  border-radius: 4px;
+}
