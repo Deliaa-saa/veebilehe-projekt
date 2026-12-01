@@ -70,3 +70,37 @@ function showSlides() {
 showSlides();
 
 setInterval(showSlides, 4000);
+
+
+/* ---------- 3) "Tooted" rippmenüü päises ---------- */
+// "Tooted" peale vajutades ei minda kohe toodete lehele, vaid avaneb menüü
+// kõigi kategooriatega. Klõps mujale või Esc klahv paneb menüü kinni.
+// Allikas: https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault
+
+const rippNupp = document.querySelector('#rippmenyy-nupp');
+const rippMenyy = document.querySelector('.rippmenyy');
+
+// Avab või sulgeb menüü ja ütleb ekraanilugejale, kas see on lahti
+function seaRippAvatud(avatud) {
+  rippMenyy.classList.toggle('avatud', avatud);
+  rippNupp.setAttribute('aria-expanded', avatud);
+}
+
+rippNupp.addEventListener('click', (sundmus) => {
+  sundmus.preventDefault(); // ära mine lingiga tooted.html lehele
+  seaRippAvatud(!rippMenyy.classList.contains('avatud'));
+});
+
+// Klõps väljaspool menüüd sulgeb selle
+document.addEventListener('click', (sundmus) => {
+  if (!rippMenyy.contains(sundmus.target)) {
+    seaRippAvatud(false);
+  }
+});
+
+// Esc klahv sulgeb menüü
+document.addEventListener('keydown', (sundmus) => {
+  if (sundmus.key === 'Escape') {
+    seaRippAvatud(false);
+  }
+});
