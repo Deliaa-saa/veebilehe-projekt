@@ -654,3 +654,23 @@ body {
     border-color: #eef1ff;
     color: #162938;
 }
+
+
+/* ---------- Teade "Lisatud korvi" (alumises servas) ---------- */
+.teade {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translate(-50%, 120px);
+    background: #162938;
+    color: #fff;
+    padding: 12px 20px;
+    font-family: "Inter", system-ui, Arial, sans-serif;
+    box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.3);
+    transition: transform 0.3s;
+    z-index: 50;
+}
+
+.teade.nahtav {
+    transform: translate(-50%, 0);
+}
