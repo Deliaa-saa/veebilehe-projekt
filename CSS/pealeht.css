@@ -674,3 +674,17 @@ body {
 .teade.nahtav {
     transform: translate(-50%, 0);
 }
+
+
+/* ---------- Pehmemad nurgad (nagu tootekaardid ja slaidiesitlus) ---------- */
+.kiirtellimus,
+.uudiskiri {
+    border-radius: 8px;
+}
+
+.kiirtellimus input,
+.kiirtellimus button,
+.uudiskiri input,
+.uudiskiri button {
+    border-radius: 6px;
+}
