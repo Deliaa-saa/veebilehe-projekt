@@ -203,6 +203,20 @@
   <!-- POPULAARSED TOOTED -->
 
 <main class="home-products">
+    <section class="kiirtellimus">
+        <div>
+            <h2>Kiirtellimus koodiga</h2>
+            <p>Tead tootekoodi? Lisa otse korvi.</p>
+        </div>
+        <form id="kiir-vorm">
+            <label for="kiir-kood" class="peidetud">Tootekood</label>
+            <input type="text" id="kiir-kood" placeholder="Tootekood" required>
+            <label for="kiir-kogus" class="peidetud">Kogus</label>
+            <input type="number" id="kiir-kogus" value="1" min="1" max="99">
+            <button type="submit">Lisa</button>
+        </form>
+        <p id="kiir-vastus" class="kiir-vastus"></p>
+    </section>
 
     <section class="popular-section">
 
@@ -394,6 +408,9 @@
 
   <script src="JavaScript/nadalatoode.js"></script>
     <script src="JavaScript/uudiskiri.js"></script>
+      <script src="JavaScript/tooteandmed.js"></script>
+  <script src="JavaScript/tootekaart.js"></script>
+  <script src="JavaScript/kiirtellimus.js"></script>
 
 </body>
 </html>
