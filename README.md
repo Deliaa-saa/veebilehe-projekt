@@ -1,7 +1,7 @@
 # veebilehe-projekt
 Selle lehe eesmärk on aidata ettevõttel Doversoft efektiivsemalt ennast klientidele promoda. Leht sisaldab ettevõtte tooteid (kontoritarbeid, mida müüakse), infot firma kohta ja kontakti. 
 
-Meie tiimis on Delia, Loreta ja Sabina. Delia vastutas sisselogimislehe loomise eest ja tegeles üleüldiselt tehnilise poolega. Loreta tegi vahelehed "Meist" ja "Kontakt" ning avalehe ning populaarsed tooted. Sabina tegi lehe kujunduse, lehed "Tooted" ja "Ostukorv", avalehe kiirtelimuse ning päise menüüd ja jaluse. Olime tööjaotusega rahul, kõik tegid oma osa.
+Meie tiimis on Delia, Loreta ja Sabina. Delia vastutas sisselogimislehe loomise eest ja tegeles üleüldiselt tehnilise poolega. Loreta tegi vahelehed "Meist" ja "Kontakt" ning avalehe ning populaarsed tooted. Sabina tegi lehe kujunduse, lehed "Tooted" ja "Ostukorv", avalehe kiirtellimuse ning päise menüüd ja jaluse. Olime tööjaotusega rahul, kõik tegid oma osa.
 
 ## Mida lehel saab teha
 - Avaleht: kiirtellimus tootekoodiga, populaarsed tooted, slaidiesitlus, nädala toode taimeriga ja uudiskiri
