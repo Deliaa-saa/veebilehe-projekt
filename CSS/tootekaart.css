@@ -409,3 +409,19 @@ main > h1 {
     background: #eef1ff;
     color: #162938;
 }
+
+
+/* "Populaarne": hele kollane ümar märk tähega (nagu avalehel)
+   (":not" jätab "3 valikut" sildi tumedaks) */
+.silt:not(.silt-valikud) {
+    background: #fff4d6;
+    color: #a86400;
+    border: 1px solid #ffd27a;
+    border-radius: 999px;
+    padding: 4px 11px;
+}
+
+.silt:not(.silt-valikud)::before {
+    content: "★ ";
+    color: #ffb020;
+}

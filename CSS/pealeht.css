@@ -689,3 +689,19 @@ body {
     border-radius: 6px;
 }
 
+
+/* ---------- "Populaarne": hele kollane ümar märk tähega ---------- */
+.popular-label {
+    background: #fff4d6;
+    color: #a86400;
+    border: 1px solid #ffd27a;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.popular-label::before {
+    content: "★ ";
+    color: #ffb020;
+}
