@@ -338,7 +338,7 @@ header {
 }
 
 .ylariba-sisu {
-    max-width: 1240px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 8px 20px;
     display: flex;
@@ -366,7 +366,7 @@ header {
 
 .jalus-sisu {
     width: 90%;
-    max-width: 1240px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -450,4 +450,20 @@ header {
 /* ---------- Logo: "dover" valge, "soft" sinine ---------- */
 .logo b {
     color: #2447f5;
+}
+
+
+/* ---------- Päise sisu sama laiusega kui lehe sisu (1200px) ---------- */
+/* Suurel ekraanil jääb logo ja nuppude kõrvale rohkem tühja ruumi */
+header {
+    padding-left: max(5%, calc((100% - 1200px) / 2));
+    padding-right: max(5%, calc((100% - 1200px) / 2));
+}
+
+/* Päis ja menüüriba näevad igal lehel täpselt ühesugused välja
+   (toodete lehtedel on muidu teine kirja suurus ja reavahe) */
+header,
+.menyy {
+    font-size: 16px;
+    line-height: normal;
 }
